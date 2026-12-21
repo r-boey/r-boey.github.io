@@ -276,8 +276,8 @@ title: Ryan-Ashleigh Boey
         <li>Jacobite studies</li>
         <li>Linguistic fiction</li>
         <li>Metafiction</li>
-        <li>Social semiotics</li>
-        <li>Singapore languages, arts, and culture</li>
+        <li>Social semiotics and sociolinguistics</li>
+        <li>Singapore arts and culture</li>
       </ul>
 
 
